@@ -1,38 +1,38 @@
 {
-  "polled_on": "2026-10-02",
+  "polled_on": "2026-12-03",
   "servers": [
     {
       "name": "usegalaxy.org",
-      "version_major": "26.1",
-      "version_minor": "2.dev0",
+      "version_major": "26.2",
+      "version_minor": "rc1",
       "reachable": true,
       "prerelease": true
     },
     {
       "name": "usegalaxy.eu",
       "version_major": "26.1",
-      "version_minor": "2.dev0",
+      "version_minor": "3.dev0",
       "reachable": true,
       "prerelease": true
     },
     {
       "name": "usegalaxy.org.au",
       "version_major": "26.1",
-      "version_minor": "2.dev0",
+      "version_minor": "3.dev0",
       "reachable": true,
       "prerelease": true
     },
     {
       "name": "usegalaxy.fr",
       "version_major": "26.0",
-      "version_minor": "2.dev0",
+      "version_minor": "3.dev0",
       "reachable": true,
       "prerelease": true
     },
     {
       "name": "usegalaxy.ca",
       "version_major": "26.1",
-      "version_minor": "2.dev0",
+      "version_minor": "3.dev0",
       "reachable": true,
       "prerelease": true
     }
